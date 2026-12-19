@@ -1,0 +1,11 @@
+[build-system]
+requires = ["setuptools>=61.0"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "jenkins-devops-project"
+version = "1.0.0"
+description = "Python project"
+
+[tool.setuptools]
+py-modules = []
